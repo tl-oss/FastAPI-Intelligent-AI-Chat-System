@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-200 dark:border-gray-800;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100 antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-300 dark:bg-gray-700 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-400 dark:bg-gray-600;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-600 text-white hover:bg-brand-700 focus:ring-brand-500 dark:bg-brand-500 dark:hover:bg-brand-600;
+  }
+
+  .btn-secondary {
+    @apply btn bg-gray-100 text-gray-900 hover:bg-gray-200 focus:ring-gray-500 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700;
+  }
+
+  .btn-danger {
+    @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500;
+  }
+
+  .btn-ghost {
+    @apply btn text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800 focus:ring-gray-500;
+  }
+
+  .input {
+    @apply w-full rounded-lg border bg-white px-4 py-2.5 text-sm text-gray-900 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent dark:bg-gray-800 dark:text-gray-100 dark:placeholder-gray-500;
+  }
+
+  .card {
+    @apply rounded-2xl border bg-white shadow-sm dark:bg-gray-800 dark:border-gray-700;
+  }
+
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  .badge-primary {
+    @apply badge bg-brand-100 text-brand-800 dark:bg-brand-900/30 dark:text-brand-300;
+  }
+
+  .badge-success {
+    @apply badge bg-green-100 text-green-800 dark:bg-green-900/30 dark:text-green-300;
+  }
+
+  .badge-warning {
+    @apply badge bg-yellow-100 text-yellow-800 dark:bg-yellow-900/30 dark:text-yellow-300;
+  }
+
+  .badge-danger {
+    @apply badge bg-red-100 text-red-800 dark:bg-red-900/30 dark:text-red-300;
+  }
+}
+
+.markdown-body {
+  @apply text-sm leading-relaxed;
+}
+
+.markdown-body p {
+  @apply my-2;
+}
+
+.markdown-body h1 {
+  @apply text-2xl font-bold my-4;
+}
+
+.markdown-body h2 {
+  @apply text-xl font-bold my-3;
+}
+
+.markdown-body h3 {
+  @apply text-lg font-semibold my-2;
+}
+
+.markdown-body ul,
+.markdown-body ol {
+  @apply pl-6 my-2;
+}
+
+.markdown-body ul {
+  @apply list-disc;
+}
+
+.markdown-body ol {
+  @apply list-decimal;
+}
+
+.markdown-body li {
+  @apply my-1;
+}
+
+.markdown-body code {
+  @apply rounded bg-gray-100 px-1.5 py-0.5 text-xs font-mono text-pink-600 dark:bg-gray-700 dark:text-pink-400;
+}
+
+.markdown-body pre {
+  @apply my-4 overflow-x-auto rounded-xl bg-gray-900 p-4;
+}
+
+.markdown-body pre code {
+  @apply bg-transparent p-0 text-gray-100;
+}
+
+.markdown-body blockquote {
+  @apply my-4 border-l-4 border-gray-300 pl-4 text-gray-600 dark:border-gray-600 dark:text-gray-400;
+}
+
+.markdown-body table {
+  @apply w-full my-4 border-collapse;
+}
+
+.markdown-body th,
+.markdown-body td {
+  @apply border px-3 py-2;
+}
+
+.markdown-body th {
+  @apply bg-gray-50 font-semibold dark:bg-gray-700;
+}
+
+.markdown-body a {
+  @apply text-brand-600 hover:underline dark:text-brand-400;
+}

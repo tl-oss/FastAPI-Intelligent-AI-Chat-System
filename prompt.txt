@@ -1,0 +1,28 @@
+请使用 FastAPI + React + PostgreSQL 开发一个 AI 聊天平台。
+
+功能：
+1. 用户登录
+2. AI 聊天
+3. 聊天记录保存
+4. Markdown 渲染
+5. 文件上传
+6. OpenAI API 对接
+7. 多会话聊天
+8. 管理后台
+9. Token 计费系统
+10. WebSocket 实时聊天
+
+技术：
+- FastAPI
+- React
+- TailwindCSS
+- PostgreSQL
+- Redis
+- Celery
+- JWT
+
+要求：
+- 使用现代化 UI
+- 响应式页面
+- 完整数据库设计
+- 提供部署方案
